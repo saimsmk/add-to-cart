@@ -1,0 +1,15 @@
+/* Contact page cards */
+.contact-section {
+    flex: 1;
+}
+
+.contact-section .info-card {
+    padding: 30px 20px;
+    border: 1px solid #e5dfd5;
+    text-align: center;
+}
+
+.contact-section .info-card h2 {
+    margin-bottom: 12px;
+    color: #121c16;
+}

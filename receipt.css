@@ -1,0 +1,84 @@
+/* Receipt page banner */
+.receipt-banner {
+    padding: 65px 20px;
+    background-color: #1d2d23;
+    color: #ffffff;
+    text-align: center;
+}
+
+.receipt-banner h1 {
+    margin-bottom: 10px;
+    font-size: 2.8rem;
+}
+
+.receipt-banner p {
+    color: #e5d7c3;
+}
+
+/* Order receipt details */
+.receipt-section {
+    flex: 1;
+    padding: 60px 0;
+}
+
+.receipt-box {
+    max-width: 760px;
+    padding: 30px;
+    border: 1px solid #e5dfd5;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.receipt-box h2 {
+    margin-bottom: 15px;
+}
+
+.receipt-details, .receipt-items {
+    margin: 20px 0;
+    padding: 18px;
+    border-radius: 6px;
+    background-color: #f8f3eb;
+}
+
+.receipt-details p, .receipt-items p {
+    margin: 8px 0;
+    color: #4a544e;
+    line-height: 1.5;
+}
+
+.receipt-total {
+    margin: 20px 0;
+    color: #a88046;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.receipt-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.print-button {
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #121c16;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+}
+
+.print-button:hover {
+    background-color: #a88046;
+}
+
+@media print {
+    .navbar, footer, .receipt-banner, .receipt-actions {
+        display: none;
+    }
+
+    body, .receipt-section {
+        background-color: #ffffff;
+    }
+}

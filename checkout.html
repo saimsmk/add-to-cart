@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe &amp; Bite - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="brand" href="index.html">Vibe <span>&amp;</span> Bite</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="checkout-banner">
+        <h1>Checkout</h1>
+        <p>Tell us where to deliver your order</p>
+    </section>
+
+    <main class="checkout-section">
+        <div class="container checkout-box">
+            <h2 class="section-title">Delivery Details</h2>
+            <div id="checkoutMessage" class="checkout-message" hidden></div>
+            <form id="checkoutForm">
+                <label for="customerName">Your name</label>
+                <input id="customerName" name="customerName" type="text" required>
+
+                <label for="customerPhone">Phone number</label>
+                <input id="customerPhone" name="customerPhone" type="tel" required>
+
+                <label for="deliveryAddress">Delivery address</label>
+                <textarea id="deliveryAddress" name="deliveryAddress" rows="4" required></textarea>
+
+                <label for="paymentMethod">Payment method</label>
+                <select id="paymentMethod" name="paymentMethod" required>
+                    <option value="">Choose a payment method</option>
+                    <option value="Cash on delivery">Cash on delivery</option>
+                </select>
+
+                <p class="checkout-total">Order total: <strong id="checkoutTotal">Rs. 0</strong></p>
+                <button class="checkout-submit" type="submit">Place Order</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <h2>Vibe <span>&amp;</span> Bite</h2>
+        <p>Open daily, 12 pm to 11 pm | 0300-1234567</p>
+        <p class="copyright">© 2026 Vibe and Bite. Air University, Multan Campus.</p>
+    </footer>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

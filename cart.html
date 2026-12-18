@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe &amp; Bite - Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <!-- Site navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="brand" href="index.html">Vibe <span>&amp;</span> Bite</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a class="active" href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cart page heading -->
+    <section class="cart-banner">
+        <h1>Your Cart</h1>
+        <p>Review your order before you enjoy it</p>
+    </section>
+
+    <!-- Cart items are added here by cart.js -->
+    <main class="cart-section">
+        <div class="container">
+            <h2 class="section-title">Your Order</h2>
+            <div id="cartItems" class="cart-items"></div>
+            <p id="emptyCart" class="empty-cart" hidden>Your cart is empty. Visit our menu to add something tasty.</p>
+
+            <div id="cartSummary" class="cart-summary" hidden>
+                <p>Total: <strong id="cartTotal">Rs. 0</strong></p>
+                <div class="cart-actions">
+                    <a class="checkout-link" href="checkout.html">Checkout</a>
+                    <button id="clearCart" class="clear-cart-btn" type="button">Clear Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+        <h2>Vibe <span>&amp;</span> Bite</h2>
+        <p>Open daily, 12 pm to 11 pm | 0300-1234567</p>
+        <p class="copyright">© 2026 Vibe and Bite. Air University, Multan Campus.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>

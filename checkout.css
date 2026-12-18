@@ -1,0 +1,89 @@
+/* Checkout page banner */
+.checkout-banner {
+    padding: 65px 20px;
+    background-color: #1d2d23;
+    color: #ffffff;
+    text-align: center;
+}
+
+.checkout-banner h1 {
+    margin-bottom: 10px;
+    font-size: 2.8rem;
+}
+
+.checkout-banner p {
+    color: #e5d7c3;
+}
+
+/* Checkout form */
+.checkout-section {
+    flex: 1;
+    padding: 60px 0;
+}
+
+.checkout-box {
+    max-width: 700px;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.checkout-box .section-title {
+    margin-bottom: 25px;
+}
+
+.checkout-box label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: bold;
+}
+
+.checkout-box input, .checkout-box textarea, .checkout-box select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cfc8bd;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #121c16;
+    font: inherit;
+}
+
+.checkout-total {
+    margin: 24px 0 16px;
+    font-size: 1.15rem;
+}
+
+.checkout-total strong {
+    color: #a88046;
+}
+
+.checkout-submit, .receipt-link {
+    display: inline-block;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #121c16;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    text-decoration: none;
+}
+
+.checkout-submit:hover, .receipt-link:hover {
+    background-color: #a88046;
+}
+
+.checkout-message {
+    margin-bottom: 18px;
+    padding: 14px;
+    border-radius: 5px;
+    background-color: #efe8dd;
+    color: #121c16;
+}
+
+@media (max-width: 600px) {
+    .checkout-box {
+        padding: 22px;
+    }
+}
